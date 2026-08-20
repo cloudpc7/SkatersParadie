@@ -1,4 +1,6 @@
-import "react-native-gesture-handler";
+import {
+  GestureHandlerRootView,
+} from "react-native-gesture-handler";
 import "../global.css";
 
 import {
@@ -10,7 +12,6 @@ import { SpaceGrotesk_700Bold } from "@expo-google-fonts/space-grotesk";
 import { Stack } from "expo-router";
 import * as SplashScreen from "expo-splash-screen";
 import { useEffect } from "react";
-import { GestureHandlerRootView } from "react-native-gesture-handler";
 import { Provider } from "react-redux";
 import { hydrateSessionOnce } from "../src/session/hydrate";
 import { store } from "../src/store";

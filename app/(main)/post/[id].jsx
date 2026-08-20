@@ -12,10 +12,12 @@ export default function PostScreen() {
 
   useEffect(() => {
     let cancelled = false;
-    setStatus("ready");
     fetchPostStub(id)
       .then((item) => {
-        if (!cancelled) setPost(item);
+        if (cancelled) return;
+        setPost(item);
+        setError(null);
+        setStatus("ready");
       })
       .catch((err) => {
         if (cancelled) return;
