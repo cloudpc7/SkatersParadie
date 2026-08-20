@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+  Color + type tokens live here (Refactoring UI):
+  - gray 100–900
+  - one primary scale
+  - two font families
+  - spacing is 4 / 8 / 16 / 24 / 32 / 48 / 64 (see tailwind.config.js)
+*/
+:root {
+  --color-gray-100: #f5f7fa;
+  --color-gray-200: #e4e7eb;
+  --color-gray-300: #cbd2d9;
+  --color-gray-400: #9aa5b1;
+  --color-gray-500: #7b8794;
+  --color-gray-600: #616e7c;
+  --color-gray-700: #52606d;
+  --color-gray-800: #3e4c59;
+  --color-gray-900: #1f2933;
+
+  --color-primary-100: #e6fffb;
+  --color-primary-200: #b3f5ea;
+  --color-primary-300: #6ee7d4;
+  --color-primary-400: #2dd4bf;
+  --color-primary-500: #14b8a6;
+  --color-primary-600: #0d9488;
+  --color-primary-700: #0f766e;
+  --color-primary-800: #115e59;
+  --color-primary-900: #134e4a;
+
+  --font-sans: Inter_400Regular;
+  --font-display: SpaceGrotesk_700Bold;
+}
